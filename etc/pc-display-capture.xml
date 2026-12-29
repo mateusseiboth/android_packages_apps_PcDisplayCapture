@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- /system_ext/etc/sysconfig/pc-display-capture.xml: the display capture service is in every system but installed
+     for nobody. Its only client, Magic Pointer, comes with the gemini add-on, whose pc-gemini.xml adds the full users
+     (the user types of every file add up). The demo user type is here because a package named with no user type at
+     all would be installed for everyone (config_userTypePackageWhitelistMode 13, implicit allowlist), and these PCs
+     never create demo users. A denylist would not do: it wins over the add-on's entry. -->
+<config>
+    <install-in-user-type package="com.google.android.desktop.display_capture_service">
+        <install-in user-type="android.os.usertype.full.DEMO" />
+    </install-in-user-type>
+</config>

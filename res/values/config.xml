@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The only app that gets the screen: Google's Magic Pointer (gPointer), and the SHA-256 of the certificate it
+         is signed with (the Googlebook's ContextualCursorPrebuilt.apk; the Play Store's updates keep it). -->
+    <string name="config_contextualCursorPackage" translatable="false">com.google.android.desktop.gpointer.app</string>
+    <string name="config_contextualCursorCertificate" translatable="false">1333EA8C324F6005ECCAE8CA291FE3386185E01519E9D20C20120ADADB5CEC7B</string>
+</resources>
